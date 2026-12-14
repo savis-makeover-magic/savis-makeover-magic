@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#74294d">
+<meta name="description" content="SAVI’S MAKEOVER MAGIC, Gohalpur, Jabalpur. Beauty services, makeup, stitching and appointment booking.">
+<title>SAVI’S MAKEOVER MAGIC | Booking</title>
+<style>
+:root{--wine:#74294d;--rose:#f8eaf0;--gold:#c79b59;--ink:#30242a;--muted:#766971;--bg:#fffafd}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Arial,"Noto Sans Devanagari",sans-serif}
+header{padding:28px 18px 38px;text-align:center;color:white;background:linear-gradient(135deg,#64203f,#a95076)}
+header h1{font-size:clamp(25px,6vw,38px);line-height:1.2;margin:4px 0}header p{margin:7px 0;color:#ffeaf2}
+main{max-width:940px;margin:auto;padding:16px}.hero{margin-top:-19px;background:white;border:1px solid #efdce5;border-radius:18px;padding:20px;text-align:center;box-shadow:0 8px 25px #55243b12}
+h2{color:var(--wine);font-size:22px;margin:25px 0 12px}.hero h2{margin:0 0 5px}.muted,.small{color:var(--muted)}.small{font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:11px}.tile,.panel{background:white;border:1px solid #efdce5;border-radius:15px;padding:15px}.tile b{display:block;color:var(--wine)}.tile p{margin:4px 0 0;color:var(--muted);font-size:13px}
+.price{font-weight:700;color:#6b3b50;margin-top:7px}
+form{background:white;border:1px solid #efdce5;border-radius:16px;padding:17px}
+label{display:block;font-weight:700;font-size:14px;margin:12px 0 5px}
+input,select,textarea{width:100%;padding:12px;border:1px solid #d9c6cf;border-radius:10px;font:inherit;background:white}
+textarea{min-height:75px}button,.btn{display:block;width:100%;border:0;border-radius:11px;padding:13px 15px;font-weight:700;font-size:15px;text-align:center;text-decoration:none;cursor:pointer}
+.primary{background:var(--wine);color:white;margin-top:15px}.green{background:#168b50;color:white;margin-top:10px}.light{background:var(--rose);color:var(--wine)}
+.actions{display:grid;grid-template-columns:1fr;gap:9px}.info{background:var(--rose);padding:16px;border-radius:15px;margin-top:20px}.info b{color:var(--wine)}
+.ad-slot{border:1px dashed #c9b4be;background:#fff;padding:14px;border-radius:12px;text-align:center;color:#897b83;font-size:12px;margin:18px 0}
+.review{border-left:3px solid var(--gold);padding:9px 12px;background:white;margin:9px 0;border-radius:0 10px 10px 0}
+footer{background:#38232e;color:white;text-align:center;padding:22px 15px;margin-top:28px}footer a{color:#ffe2ed}
+.admin{background:#fff;border:1px solid #efdce5;border-radius:16px;padding:16px;margin-top:24px}
+.admin summary{font-weight:700;color:var(--wine);cursor:pointer}.admin-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.hidden{display:none!important}
+@media(min-width:650px){main{padding:24px}.grid{grid-template-columns:repeat(3,1fr)}.actions{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<header>
+ <div style="font-size:12px;letter-spacing:2px">BEAUTY • MAKEUP • STITCHING</div>
+ <h1>SAVI’S MAKEOVER MAGIC</h1>
+ <p>आपकी खूबसूरती, हमारा हुनर ✨</p>
+</header>
+<main>
+ <section class="hero">
+  <h2>अपॉइंटमेंट बुक करें</h2>
+  <div class="muted">सर्विस चुनें, तारीख बताएं और WhatsApp पर अनुरोध भेजें।</div>
+ </section>
+
+ <h2>हमारी सेवाएँ और रेट</h2>
+ <section class="grid" id="serviceGrid">
+  <article class="tile"><b>Bridal Makeup</b><p>दुल्हन का खास मेकअप</p><div class="price">रेट के लिए संपर्क करें</div></article>
+  <article class="tile"><b>Party Makeup</b><p>पार्टी और फंक्शन मेकअप</p><div class="price">रेट के लिए संपर्क करें</div></article>
+  <article class="tile"><b>Facial & Skin Care</b><p>फेशियल और स्किन केयर</p><div class="price">रेट के लिए संपर्क करें</div></article>
+  <article class="tile"><b>Beauty Parlour Services</b><p>ब्यूटी एवं ग्रूमिंग सेवाएँ</p><div class="price">रेट के लिए संपर्क करें</div></article>
+  <article class="tile"><b>Hair Styling</b><p>हेयर स्टाइलिंग</p><div class="price">रेट के लिए संपर्क करें</div></article>
+  <article class="tile"><b>Suit & Gown Stitching</b><p>साड़ी से सूट और गाउन सिलाई</p><div class="price">डिजाइन के अनुसार</div></article>
+ </section>
+
+ <div class="ad-slot" id="adTop">Advertisement space<br><span>AdSense approval और publisher code मिलने के बाद यहां विज्ञापन दिखाया जा सकता है।</span></div>
+
+ <h2>बुकिंग फॉर्म</h2>
+ <form id="bookingForm">
+  <label for="name">आपका नाम *</label><input id="name" name="name" required autocomplete="name" placeholder="अपना नाम लिखें">
+  <label for="phone">मोबाइल नंबर *</label><input id="phone" name="phone" required inputmode="numeric" pattern="[6-9][0-9]{9}" maxlength="10" placeholder="10 अंकों का मोबाइल नंबर">
+  <label for="service">सर्विस *</label>
+  <select id="service" name="service" required><option value="">सर्विस चुनें</option><option>Bridal Makeup</option><option>Party Makeup</option><option>Facial & Skin Care</option><option>Beauty Parlour Services</option><option>Hair Styling</option><option>Suit & Gown Stitching</option><option>अन्य</option></select>
+  <label for="date">पसंदीदा तारीख *</label><input id="date" name="date" type="date" required>
+  <label for="time">पसंदीदा समय</label><select id="time" name="time"><option value="">समय चुनें</option><option>सुबह 9–11 बजे</option><option>11 बजे–दोपहर 1 बजे</option><option>दोपहर 1–3 बजे</option><option>3–5 बजे</option><option>शाम 5–7 बजे</option></select>
+  <label for="details">अतिरिक्त जानकारी</label><textarea id="details" name="details" placeholder="कार्यक्रम, मेकअप या सिलाई की जानकारी"></textarea>
+  <button class="primary" type="submit">WhatsApp पर बुकिंग भेजें</button>
+  <p class="small">बुकिंग तभी पक्की होगी जब पार्लर से तारीख और समय की पुष्टि मिलेगी।</p>
+ </form>
+
+ <h2>हमारे काम की फोटो</h2>
+ <section class="panel">
+  <p class="muted">यहां अपने Bridal Makeup, Party Makeup और Suit/Gown Stitching की असली फोटो जोड़ें। फोटो भेजने पर इन्हें वेबसाइट में लगा सकते हैं।</p>
+ </section>
+
+ <h2>ग्राहकों की राय</h2>
+ <section class="panel">
+  <p class="muted">अभी ग्राहकों की प्रमाणित समीक्षाएं उपलब्ध नहीं हैं। ग्राहक की अनुमति लेकर उनकी असली राय यहां जोड़ें।</p>
+ </section>
+
+ <div class="ad-slot" id="adBottom">Advertisement space — AdSense approval के बाद</div>
+
+ <section class="info">
+  <b>पता</b><br>Sanskar Parisar, Amkhera Road, Gohalpur, Jabalpur<br><br>
+  <b>फोन / WhatsApp</b><br><a href="tel:6261217644">6261217644</a>
+ </section>
+ <div class="actions">
+  <a class="btn green" href="https://wa.me/916261217644?text=Namaste%20SAVI%E2%80%99S%20MAKEOVER%20MAGIC%2C%20mujhe%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">सीधे WhatsApp करें</a>
+  <a class="btn light" href="https://www.google.com/maps/search/?api=1&query=Sanskar+Parisar%2C+Amkhera+Road%2C+Gohalpur%2C+Jabalpur" target="_blank" rel="noopener">Google Maps पर रास्ता देखें</a>
+ </div>
+
+ <details class="admin">
+  <summary>पार्लर मालिक के लिए — रेट बदलने का तरीका</summary>
+  <p class="small">यह शुरुआती स्थानीय एडिटर है। इसमें बदले गए रेट इसी ब्राउज़र/डिवाइस पर सेव होंगे; वेबसाइट के सभी ग्राहकों के लिए रेट बदलने हेतु वेबसाइट की फाइल अपडेट करनी होगी।</p>
+  <div id="rateEditor"></div>
+  <button type="button" class="primary" id="saveRates">इस डिवाइस पर रेट सेव करें</button>
+ </details>
+</main>
+<footer><b>SAVI’S MAKEOVER MAGIC</b><br>Sanskar Parisar, Amkhera Road, Gohalpur, Jabalpur<br>© <span id="year"></span></footer>
+
+<script>
+const WHATSAPP_NUMBER = "916261217644";
+// Optional: after deploying the included Google Apps Script, paste its Web App URL here.
+// Leave blank to use WhatsApp-only booking.
+const GOOGLE_SCRIPT_URL = "";
+const dateEl=document.getElementById("date");
+const now=new Date();dateEl.min=new Date(now-now.getTimezoneOffset()*60000).toISOString().slice(0,10);
+document.getElementById("year").textContent=new Date().getFullYear();
+
+document.getElementById("bookingForm").addEventListener("submit",async function(e){
+ e.preventDefault();if(!this.reportValidity())return;
+ const d=Object.fromEntries(new FormData(this).entries());
+ const message=[
+  "Namaste SAVI’S MAKEOVER MAGIC! Mujhe appointment booking karni hai.",
+  "Naam: "+d.name,"Mobile: "+d.phone,"Service: "+d.service,
+  "Date: "+d.date,"Time: "+(d.time||"Not specified"),
+  "Details: "+(d.details||"None")
+ ].join("\n");
+ // WhatsApp is the reliable fallback. If a Google Apps Script URL is configured,
+ // attempt to record the booking in the connected Google Sheet first.
+ if(GOOGLE_SCRIPT_URL){
+  try{await fetch(GOOGLE_SCRIPT_URL,{method:"POST",mode:"no-cors",headers:{"Content-Type":"application/x-www-form-urlencoded"},body:new URLSearchParams(d)});}catch(err){}
+ }
+ window.open("https://wa.me/"+WHATSAPP_NUMBER+"?text="+encodeURIComponent(message),"_blank");
+});
+
+const serviceNames=["Bridal Makeup","Party Makeup","Facial & Skin Care","Beauty Parlour Services","Hair Styling","Suit & Gown Stitching"];
+const rateEditor=document.getElementById("rateEditor");
+const saved=JSON.parse(localStorage.getItem("savisRates")||"{}");
+serviceNames.forEach((s,i)=>{
+ const row=document.createElement("div");row.style.margin="10px 0";
+ const label=document.createElement("label");label.textContent=s;
+ const input=document.createElement("input");input.placeholder="उदाहरण: ₹1500 या रेट के लिए संपर्क करें";input.value=saved[s]||"रेट के लिए संपर्क करें";input.dataset.service=s;
+ row.append(label,input);rateEditor.append(row);
+});
+document.getElementById("saveRates").addEventListener("click",()=>{
+ const rates={};rateEditor.querySelectorAll("input").forEach(i=>rates[i.dataset.service]=i.value.trim()||"रेट के लिए संपर्क करें");
+ localStorage.setItem("savisRates",JSON.stringify(rates));alert("रेट इस डिवाइस पर सेव हो गए। ध्यान दें: ये बदलाव केवल इसी डिवाइस पर दिखेंगे।");
+});
+</script>
+</body></html>
